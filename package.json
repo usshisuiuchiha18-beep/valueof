@@ -1,0 +1,9 @@
+{
+  "name": "sifat-ahsan-dashboard",
+  "version": "1.0.0",
+  "description": "Sifat Ahsan Glory Dashboard",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
